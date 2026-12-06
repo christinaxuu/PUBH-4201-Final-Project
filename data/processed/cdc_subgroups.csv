@@ -1,0 +1,981 @@
+state_abbr,demographic_category,demographic_group,diabetes_crude_pct,cdc_footnote
+AK,Sex,Male,9.7,
+AK,Sex,Female,9.1,
+AK,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+AK,Age Group,25-34,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+AK,Age Group,35-44,3.6,
+AK,Age Group,45-54,11.6,
+AK,Age Group,55-64,17.6,
+AK,Age Group,65+,19.4,
+AK,Race/Ethnicity,"White, non-Hispanic",8.7,
+AK,Race/Ethnicity,"Black, non-Hispanic",19.1,
+AK,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",10.8,
+AK,Race/Ethnicity,"Asian, non-Hispanic",9.3,
+AK,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+AK,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+AK,Race/Ethnicity,"Multiracial, non-Hispanic",6.8,
+AK,Race/Ethnicity,Hispanic,9.5,
+AK,Education Attained,Less than H.S.,12.6,
+AK,Education Attained,H.S. or G.E.D.,7.5,
+AK,Education Attained,Some post-H.S.,11.4,
+AK,Education Attained,College graduate,8.2,
+AL,Sex,Male,14.0,
+AL,Sex,Female,16.0,
+AL,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+AL,Age Group,25-34,3.0,
+AL,Age Group,35-44,7.7,
+AL,Age Group,45-54,15.7,
+AL,Age Group,55-64,26.7,
+AL,Age Group,65+,26.9,
+AL,Race/Ethnicity,"White, non-Hispanic",14.3,
+AL,Race/Ethnicity,"Black, non-Hispanic",20.4,
+AL,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+AL,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+AL,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,No responses for this data cell
+AL,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+AL,Race/Ethnicity,"Multiracial, non-Hispanic",9.8,
+AL,Race/Ethnicity,Hispanic,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+AL,Education Attained,Less than H.S.,20.3,
+AL,Education Attained,H.S. or G.E.D.,16.1,
+AL,Education Attained,Some post-H.S.,14.5,
+AL,Education Attained,College graduate,11.9,
+AR,Sex,Male,16.4,
+AR,Sex,Female,14.3,
+AR,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+AR,Age Group,25-34,4.9,
+AR,Age Group,35-44,10.4,
+AR,Age Group,45-54,17.8,
+AR,Age Group,55-64,23.3,
+AR,Age Group,65+,26.3,
+AR,Race/Ethnicity,"White, non-Hispanic",14.8,
+AR,Race/Ethnicity,"Black, non-Hispanic",19.6,
+AR,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",15.8,
+AR,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+AR,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+AR,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+AR,Race/Ethnicity,"Multiracial, non-Hispanic",11.7,
+AR,Race/Ethnicity,Hispanic,14.5,
+AR,Education Attained,Less than H.S.,20.4,
+AR,Education Attained,H.S. or G.E.D.,16.0,
+AR,Education Attained,Some post-H.S.,14.4,
+AR,Education Attained,College graduate,13.1,
+AZ,Sex,Male,12.3,
+AZ,Sex,Female,10.8,
+AZ,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+AZ,Age Group,25-34,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+AZ,Age Group,35-44,6.5,
+AZ,Age Group,45-54,13.3,
+AZ,Age Group,55-64,20.3,
+AZ,Age Group,65+,20.6,
+AZ,Race/Ethnicity,"White, non-Hispanic",11.0,
+AZ,Race/Ethnicity,"Black, non-Hispanic",13.3,
+AZ,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",19.0,
+AZ,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+AZ,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+AZ,Race/Ethnicity,"Other, non-Hispanic",15.7,
+AZ,Race/Ethnicity,"Multiracial, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+AZ,Race/Ethnicity,Hispanic,11.9,
+AZ,Education Attained,Less than H.S.,17.5,
+AZ,Education Attained,H.S. or G.E.D.,11.7,
+AZ,Education Attained,Some post-H.S.,12.0,
+AZ,Education Attained,College graduate,8.5,
+CA,Sex,Male,13.5,
+CA,Sex,Female,11.7,
+CA,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+CA,Age Group,25-34,2.6,
+CA,Age Group,35-44,6.3,
+CA,Age Group,45-54,15.8,
+CA,Age Group,55-64,20.2,
+CA,Age Group,65+,24.9,
+CA,Race/Ethnicity,"White, non-Hispanic",9.5,
+CA,Race/Ethnicity,"Black, non-Hispanic",17.9,
+CA,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+CA,Race/Ethnicity,"Asian, non-Hispanic",14.2,
+CA,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+CA,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+CA,Race/Ethnicity,"Multiracial, non-Hispanic",12.3,
+CA,Race/Ethnicity,Hispanic,13.9,
+CA,Education Attained,Less than H.S.,19.9,
+CA,Education Attained,H.S. or G.E.D.,10.9,
+CA,Education Attained,Some post-H.S.,13.7,
+CA,Education Attained,College graduate,9.3,
+CO,Sex,Male,9.0,
+CO,Sex,Female,7.8,
+CO,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+CO,Age Group,25-34,1.9,
+CO,Age Group,35-44,3.7,
+CO,Age Group,45-54,9.8,
+CO,Age Group,55-64,13.2,
+CO,Age Group,65+,17.9,
+CO,Race/Ethnicity,"White, non-Hispanic",7.6,
+CO,Race/Ethnicity,"Black, non-Hispanic",10.3,
+CO,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",14.2,
+CO,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+CO,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+CO,Race/Ethnicity,"Other, non-Hispanic",9.0,
+CO,Race/Ethnicity,"Multiracial, non-Hispanic",6.1,
+CO,Race/Ethnicity,Hispanic,10.9,
+CO,Education Attained,Less than H.S.,14.6,
+CO,Education Attained,H.S. or G.E.D.,8.7,
+CO,Education Attained,Some post-H.S.,9.4,
+CO,Education Attained,College graduate,6.3,
+CT,Sex,Male,12.7,
+CT,Sex,Female,10.7,
+CT,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+CT,Age Group,25-34,2.6,
+CT,Age Group,35-44,6.3,
+CT,Age Group,45-54,10.1,
+CT,Age Group,55-64,19.4,
+CT,Age Group,65+,21.1,
+CT,Race/Ethnicity,"White, non-Hispanic",10.4,
+CT,Race/Ethnicity,"Black, non-Hispanic",18.9,
+CT,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+CT,Race/Ethnicity,"Asian, non-Hispanic",13.2,
+CT,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+CT,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+CT,Race/Ethnicity,"Multiracial, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+CT,Race/Ethnicity,Hispanic,11.0,
+CT,Education Attained,Less than H.S.,20.0,
+CT,Education Attained,H.S. or G.E.D.,14.2,
+CT,Education Attained,Some post-H.S.,11.3,
+CT,Education Attained,College graduate,8.3,
+DE,Sex,Male,14.5,
+DE,Sex,Female,12.1,
+DE,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+DE,Age Group,25-34,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+DE,Age Group,35-44,7.3,
+DE,Age Group,45-54,12.2,
+DE,Age Group,55-64,17.6,
+DE,Age Group,65+,25.2,
+DE,Race/Ethnicity,"White, non-Hispanic",14.6,
+DE,Race/Ethnicity,"Black, non-Hispanic",14.0,
+DE,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+DE,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+DE,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,No responses for this data cell
+DE,Race/Ethnicity,"Other, non-Hispanic",,No responses for this data cell
+DE,Race/Ethnicity,"Multiracial, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+DE,Race/Ethnicity,Hispanic,9.8,
+DE,Education Attained,Less than H.S.,17.4,
+DE,Education Attained,H.S. or G.E.D.,15.1,
+DE,Education Attained,Some post-H.S.,15.3,
+DE,Education Attained,College graduate,8.5,
+FL,Sex,Male,12.6,
+FL,Sex,Female,11.4,
+FL,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+FL,Age Group,25-34,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+FL,Age Group,35-44,3.4,
+FL,Age Group,45-54,11.7,
+FL,Age Group,55-64,19.7,
+FL,Age Group,65+,21.0,
+FL,Race/Ethnicity,"White, non-Hispanic",11.9,
+FL,Race/Ethnicity,"Black, non-Hispanic",13.7,
+FL,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+FL,Race/Ethnicity,"Asian, non-Hispanic",13.5,
+FL,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+FL,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+FL,Race/Ethnicity,"Multiracial, non-Hispanic",13.4,
+FL,Race/Ethnicity,Hispanic,11.0,
+FL,Education Attained,Less than H.S.,18.9,
+FL,Education Attained,H.S. or G.E.D.,12.3,
+FL,Education Attained,Some post-H.S.,11.1,
+FL,Education Attained,College graduate,9.9,
+GA,Sex,Male,13.0,
+GA,Sex,Female,12.7,
+GA,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+GA,Age Group,25-34,3.3,
+GA,Age Group,35-44,5.3,
+GA,Age Group,45-54,15.1,
+GA,Age Group,55-64,20.2,
+GA,Age Group,65+,27.0,
+GA,Race/Ethnicity,"White, non-Hispanic",12.2,
+GA,Race/Ethnicity,"Black, non-Hispanic",14.8,
+GA,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+GA,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+GA,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+GA,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+GA,Race/Ethnicity,"Multiracial, non-Hispanic",14.5,
+GA,Race/Ethnicity,Hispanic,9.8,
+GA,Education Attained,Less than H.S.,19.2,
+GA,Education Attained,H.S. or G.E.D.,11.2,
+GA,Education Attained,Some post-H.S.,14.3,
+GA,Education Attained,College graduate,10.2,
+HI,Sex,Male,12.6,
+HI,Sex,Female,10.5,
+HI,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+HI,Age Group,25-34,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+HI,Age Group,35-44,5.7,
+HI,Age Group,45-54,12.7,
+HI,Age Group,55-64,17.7,
+HI,Age Group,65+,19.2,
+HI,Race/Ethnicity,"White, non-Hispanic",7.1,
+HI,Race/Ethnicity,"Black, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+HI,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+HI,Race/Ethnicity,"Asian, non-Hispanic",13.1,
+HI,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",15.7,
+HI,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+HI,Race/Ethnicity,"Multiracial, non-Hispanic",12.8,
+HI,Race/Ethnicity,Hispanic,10.1,
+HI,Education Attained,Less than H.S.,20.3,
+HI,Education Attained,H.S. or G.E.D.,10.5,
+HI,Education Attained,Some post-H.S.,12.8,
+HI,Education Attained,College graduate,9.4,
+IA,Sex,Male,12.0,
+IA,Sex,Female,10.8,
+IA,Age Group,18-24,1.7,
+IA,Age Group,25-34,2.1,
+IA,Age Group,35-44,5.3,
+IA,Age Group,45-54,13.7,
+IA,Age Group,55-64,16.8,
+IA,Age Group,65+,21.9,
+IA,Race/Ethnicity,"White, non-Hispanic",11.8,
+IA,Race/Ethnicity,"Black, non-Hispanic",10.6,
+IA,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+IA,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+IA,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+IA,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+IA,Race/Ethnicity,"Multiracial, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+IA,Race/Ethnicity,Hispanic,9.3,
+IA,Education Attained,Less than H.S.,12.6,
+IA,Education Attained,H.S. or G.E.D.,11.7,
+IA,Education Attained,Some post-H.S.,12.8,
+IA,Education Attained,College graduate,9.2,
+ID,Sex,Male,10.4,
+ID,Sex,Female,8.3,
+ID,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ID,Age Group,25-34,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ID,Age Group,35-44,7.4,
+ID,Age Group,45-54,8.7,
+ID,Age Group,55-64,12.5,
+ID,Age Group,65+,18.1,
+ID,Race/Ethnicity,"White, non-Hispanic",9.7,
+ID,Race/Ethnicity,"Black, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ID,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ID,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ID,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ID,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ID,Race/Ethnicity,"Multiracial, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ID,Race/Ethnicity,Hispanic,5.7,
+ID,Education Attained,Less than H.S.,12.8,
+ID,Education Attained,H.S. or G.E.D.,9.2,
+ID,Education Attained,Some post-H.S.,10.5,
+ID,Education Attained,College graduate,6.7,
+IL,Sex,Male,13.3,
+IL,Sex,Female,12.3,
+IL,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+IL,Age Group,25-34,2.8,
+IL,Age Group,35-44,6.5,
+IL,Age Group,45-54,14.2,
+IL,Age Group,55-64,22.3,
+IL,Age Group,65+,23.3,
+IL,Race/Ethnicity,"White, non-Hispanic",11.6,
+IL,Race/Ethnicity,"Black, non-Hispanic",15.2,
+IL,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+IL,Race/Ethnicity,"Asian, non-Hispanic",10.9,
+IL,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+IL,Race/Ethnicity,"Other, non-Hispanic",23.8,
+IL,Race/Ethnicity,"Multiracial, non-Hispanic",13.7,
+IL,Race/Ethnicity,Hispanic,15.2,
+IL,Education Attained,Less than H.S.,20.6,
+IL,Education Attained,H.S. or G.E.D.,13.4,
+IL,Education Attained,Some post-H.S.,14.3,
+IL,Education Attained,College graduate,8.8,
+IN,Sex,Male,15.2,
+IN,Sex,Female,13.3,
+IN,Age Group,18-24,2.2,
+IN,Age Group,25-34,3.2,
+IN,Age Group,35-44,7.4,
+IN,Age Group,45-54,16.0,
+IN,Age Group,55-64,22.3,
+IN,Age Group,65+,27.0,
+IN,Race/Ethnicity,"White, non-Hispanic",14.4,
+IN,Race/Ethnicity,"Black, non-Hispanic",18.3,
+IN,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+IN,Race/Ethnicity,"Asian, non-Hispanic",5.3,
+IN,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+IN,Race/Ethnicity,"Other, non-Hispanic",19.7,
+IN,Race/Ethnicity,"Multiracial, non-Hispanic",10.2,
+IN,Race/Ethnicity,Hispanic,12.2,
+IN,Education Attained,Less than H.S.,13.9,
+IN,Education Attained,H.S. or G.E.D.,16.2,
+IN,Education Attained,Some post-H.S.,15.5,
+IN,Education Attained,College graduate,10.7,
+KS,Sex,Male,12.2,
+KS,Sex,Female,12.8,
+KS,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+KS,Age Group,25-34,2.2,
+KS,Age Group,35-44,6.6,
+KS,Age Group,45-54,12.6,
+KS,Age Group,55-64,20.8,
+KS,Age Group,65+,25.3,
+KS,Race/Ethnicity,"White, non-Hispanic",12.7,
+KS,Race/Ethnicity,"Black, non-Hispanic",14.5,
+KS,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",17.3,
+KS,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+KS,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+KS,Race/Ethnicity,"Other, non-Hispanic",16.3,
+KS,Race/Ethnicity,"Multiracial, non-Hispanic",11.0,
+KS,Race/Ethnicity,Hispanic,10.2,
+KS,Education Attained,Less than H.S.,16.3,
+KS,Education Attained,H.S. or G.E.D.,12.2,
+KS,Education Attained,Some post-H.S.,14.0,
+KS,Education Attained,College graduate,10.2,
+KY,Sex,Male,16.4,
+KY,Sex,Female,16.0,
+KY,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+KY,Age Group,25-34,4.1,
+KY,Age Group,35-44,8.9,
+KY,Age Group,45-54,18.1,
+KY,Age Group,55-64,28.3,
+KY,Age Group,65+,27.2,
+KY,Race/Ethnicity,"White, non-Hispanic",16.3,
+KY,Race/Ethnicity,"Black, non-Hispanic",19.7,
+KY,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+KY,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+KY,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+KY,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+KY,Race/Ethnicity,"Multiracial, non-Hispanic",17.2,
+KY,Race/Ethnicity,Hispanic,8.8,
+KY,Education Attained,Less than H.S.,21.1,
+KY,Education Attained,H.S. or G.E.D.,17.7,
+KY,Education Attained,Some post-H.S.,16.3,
+KY,Education Attained,College graduate,11.7,
+LA,Sex,Male,15.4,
+LA,Sex,Female,15.4,
+LA,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+LA,Age Group,25-34,3.4,
+LA,Age Group,35-44,9.2,
+LA,Age Group,45-54,18.2,
+LA,Age Group,55-64,25.2,
+LA,Age Group,65+,28.1,
+LA,Race/Ethnicity,"White, non-Hispanic",13.7,
+LA,Race/Ethnicity,"Black, non-Hispanic",20.5,
+LA,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+LA,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+LA,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+LA,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+LA,Race/Ethnicity,"Multiracial, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+LA,Race/Ethnicity,Hispanic,12.7,
+LA,Education Attained,Less than H.S.,24.3,
+LA,Education Attained,H.S. or G.E.D.,15.3,
+LA,Education Attained,Some post-H.S.,16.0,
+LA,Education Attained,College graduate,10.1,
+MA,Sex,Male,10.7,
+MA,Sex,Female,8.5,
+MA,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MA,Age Group,25-34,1.8,
+MA,Age Group,35-44,5.3,
+MA,Age Group,45-54,8.6,
+MA,Age Group,55-64,15.8,
+MA,Age Group,65+,18.1,
+MA,Race/Ethnicity,"White, non-Hispanic",9.0,
+MA,Race/Ethnicity,"Black, non-Hispanic",12.1,
+MA,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MA,Race/Ethnicity,"Asian, non-Hispanic",7.5,
+MA,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MA,Race/Ethnicity,"Other, non-Hispanic",15.8,
+MA,Race/Ethnicity,"Multiracial, non-Hispanic",8.1,
+MA,Race/Ethnicity,Hispanic,11.5,
+MA,Education Attained,Less than H.S.,14.7,
+MA,Education Attained,H.S. or G.E.D.,11.2,
+MA,Education Attained,Some post-H.S.,10.6,
+MA,Education Attained,College graduate,6.9,
+MD,Sex,Male,12.7,
+MD,Sex,Female,12.2,
+MD,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MD,Age Group,25-34,2.5,
+MD,Age Group,35-44,6.3,
+MD,Age Group,45-54,12.7,
+MD,Age Group,55-64,19.7,
+MD,Age Group,65+,23.8,
+MD,Race/Ethnicity,"White, non-Hispanic",11.2,
+MD,Race/Ethnicity,"Black, non-Hispanic",15.0,
+MD,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MD,Race/Ethnicity,"Asian, non-Hispanic",13.0,
+MD,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MD,Race/Ethnicity,"Other, non-Hispanic",20.0,
+MD,Race/Ethnicity,"Multiracial, non-Hispanic",11.5,
+MD,Race/Ethnicity,Hispanic,10.1,
+MD,Education Attained,Less than H.S.,17.9,
+MD,Education Attained,H.S. or G.E.D.,13.5,
+MD,Education Attained,Some post-H.S.,13.9,
+MD,Education Attained,College graduate,9.4,
+ME,Sex,Male,12.1,
+ME,Sex,Female,10.8,
+ME,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ME,Age Group,25-34,1.7,
+ME,Age Group,35-44,4.6,
+ME,Age Group,45-54,11.2,
+ME,Age Group,55-64,16.3,
+ME,Age Group,65+,20.5,
+ME,Race/Ethnicity,"White, non-Hispanic",11.7,
+ME,Race/Ethnicity,"Black, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ME,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",16.0,
+ME,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ME,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ME,Race/Ethnicity,"Other, non-Hispanic",15.2,
+ME,Race/Ethnicity,"Multiracial, non-Hispanic",7.0,
+ME,Race/Ethnicity,Hispanic,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ME,Education Attained,Less than H.S.,15.6,
+ME,Education Attained,H.S. or G.E.D.,12.6,
+ME,Education Attained,Some post-H.S.,13.3,
+ME,Education Attained,College graduate,7.9,
+MI,Sex,Male,14.2,
+MI,Sex,Female,13.1,
+MI,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MI,Age Group,25-34,3.3,
+MI,Age Group,35-44,5.5,
+MI,Age Group,45-54,16.4,
+MI,Age Group,55-64,21.3,
+MI,Age Group,65+,23.6,
+MI,Race/Ethnicity,"White, non-Hispanic",12.8,
+MI,Race/Ethnicity,"Black, non-Hispanic",19.7,
+MI,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MI,Race/Ethnicity,"Asian, non-Hispanic",8.2,
+MI,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MI,Race/Ethnicity,"Other, non-Hispanic",12.3,
+MI,Race/Ethnicity,"Multiracial, non-Hispanic",14.7,
+MI,Race/Ethnicity,Hispanic,12.9,
+MI,Education Attained,Less than H.S.,19.1,
+MI,Education Attained,H.S. or G.E.D.,14.0,
+MI,Education Attained,Some post-H.S.,15.5,
+MI,Education Attained,College graduate,9.5,
+MN,Sex,Male,10.4,
+MN,Sex,Female,9.7,
+MN,Age Group,18-24,1.6,
+MN,Age Group,25-34,2.3,
+MN,Age Group,35-44,5.5,
+MN,Age Group,45-54,10.3,
+MN,Age Group,55-64,14.9,
+MN,Age Group,65+,19.6,
+MN,Race/Ethnicity,"White, non-Hispanic",9.6,
+MN,Race/Ethnicity,"Black, non-Hispanic",12.4,
+MN,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",22.2,
+MN,Race/Ethnicity,"Asian, non-Hispanic",10.3,
+MN,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MN,Race/Ethnicity,"Other, non-Hispanic",12.7,
+MN,Race/Ethnicity,"Multiracial, non-Hispanic",5.4,
+MN,Race/Ethnicity,Hispanic,12.3,
+MN,Education Attained,Less than H.S.,14.0,
+MN,Education Attained,H.S. or G.E.D.,10.8,
+MN,Education Attained,Some post-H.S.,11.2,
+MN,Education Attained,College graduate,7.7,
+MO,Sex,Male,11.9,
+MO,Sex,Female,10.6,
+MO,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MO,Age Group,25-34,3.0,
+MO,Age Group,35-44,4.6,
+MO,Age Group,45-54,11.2,
+MO,Age Group,55-64,16.7,
+MO,Age Group,65+,22.4,
+MO,Race/Ethnicity,"White, non-Hispanic",11.4,
+MO,Race/Ethnicity,"Black, non-Hispanic",13.4,
+MO,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MO,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MO,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MO,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MO,Race/Ethnicity,"Multiracial, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MO,Race/Ethnicity,Hispanic,7.1,
+MO,Education Attained,Less than H.S.,16.0,
+MO,Education Attained,H.S. or G.E.D.,11.2,
+MO,Education Attained,Some post-H.S.,11.6,
+MO,Education Attained,College graduate,9.4,
+MS,Sex,Male,16.0,
+MS,Sex,Female,14.5,
+MS,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MS,Age Group,25-34,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MS,Age Group,35-44,6.3,
+MS,Age Group,45-54,19.9,
+MS,Age Group,55-64,24.7,
+MS,Age Group,65+,28.7,
+MS,Race/Ethnicity,"White, non-Hispanic",14.8,
+MS,Race/Ethnicity,"Black, non-Hispanic",17.3,
+MS,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MS,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MS,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MS,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MS,Race/Ethnicity,"Multiracial, non-Hispanic",,No responses for this data cell
+MS,Race/Ethnicity,Hispanic,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MS,Education Attained,Less than H.S.,21.2,
+MS,Education Attained,H.S. or G.E.D.,13.8,
+MS,Education Attained,Some post-H.S.,15.7,
+MS,Education Attained,College graduate,12.8,
+MT,Sex,Male,9.0,
+MT,Sex,Female,8.4,
+MT,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MT,Age Group,25-34,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MT,Age Group,35-44,3.9,
+MT,Age Group,45-54,8.3,
+MT,Age Group,55-64,12.4,
+MT,Age Group,65+,16.4,
+MT,Race/Ethnicity,"White, non-Hispanic",8.4,
+MT,Race/Ethnicity,"Black, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MT,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",16.0,
+MT,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MT,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MT,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+MT,Race/Ethnicity,"Multiracial, non-Hispanic",6.8,
+MT,Race/Ethnicity,Hispanic,6.4,
+MT,Education Attained,Less than H.S.,12.0,
+MT,Education Attained,H.S. or G.E.D.,8.3,
+MT,Education Attained,Some post-H.S.,10.8,
+MT,Education Attained,College graduate,6.3,
+NC,Sex,Male,13.0,
+NC,Sex,Female,13.3,
+NC,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NC,Age Group,25-34,3.9,
+NC,Age Group,35-44,3.8,
+NC,Age Group,45-54,13.9,
+NC,Age Group,55-64,21.6,
+NC,Age Group,65+,26.0,
+NC,Race/Ethnicity,"White, non-Hispanic",13.3,
+NC,Race/Ethnicity,"Black, non-Hispanic",17.5,
+NC,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NC,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NC,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,No responses for this data cell
+NC,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NC,Race/Ethnicity,"Multiracial, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NC,Race/Ethnicity,Hispanic,8.1,
+NC,Education Attained,Less than H.S.,17.2,
+NC,Education Attained,H.S. or G.E.D.,15.3,
+NC,Education Attained,Some post-H.S.,13.9,
+NC,Education Attained,College graduate,9.4,
+ND,Sex,Male,11.8,
+ND,Sex,Female,9.4,
+ND,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ND,Age Group,25-34,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ND,Age Group,35-44,6.1,
+ND,Age Group,45-54,12.4,
+ND,Age Group,55-64,17.2,
+ND,Age Group,65+,21.3,
+ND,Race/Ethnicity,"White, non-Hispanic",10.2,
+ND,Race/Ethnicity,"Black, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ND,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",20.1,
+ND,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ND,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ND,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ND,Race/Ethnicity,"Multiracial, non-Hispanic",9.7,
+ND,Race/Ethnicity,Hispanic,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+ND,Education Attained,Less than H.S.,14.2,
+ND,Education Attained,H.S. or G.E.D.,9.2,
+ND,Education Attained,Some post-H.S.,11.4,
+ND,Education Attained,College graduate,9.9,
+NE,Sex,Male,11.1,
+NE,Sex,Female,10.0,
+NE,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NE,Age Group,25-34,1.8,
+NE,Age Group,35-44,4.8,
+NE,Age Group,45-54,11.5,
+NE,Age Group,55-64,17.4,
+NE,Age Group,65+,20.7,
+NE,Race/Ethnicity,"White, non-Hispanic",10.3,
+NE,Race/Ethnicity,"Black, non-Hispanic",12.4,
+NE,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",20.9,
+NE,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NE,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,No responses for this data cell
+NE,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NE,Race/Ethnicity,"Multiracial, non-Hispanic",9.3,
+NE,Race/Ethnicity,Hispanic,11.6,
+NE,Education Attained,Less than H.S.,14.0,
+NE,Education Attained,H.S. or G.E.D.,10.8,
+NE,Education Attained,Some post-H.S.,10.6,
+NE,Education Attained,College graduate,9.1,
+NH,Sex,Male,11.8,
+NH,Sex,Female,8.5,
+NH,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NH,Age Group,25-34,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NH,Age Group,35-44,4.0,
+NH,Age Group,45-54,8.6,
+NH,Age Group,55-64,13.9,
+NH,Age Group,65+,19.5,
+NH,Race/Ethnicity,"White, non-Hispanic",10.5,
+NH,Race/Ethnicity,"Black, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NH,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NH,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NH,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,No responses for this data cell
+NH,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NH,Race/Ethnicity,"Multiracial, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NH,Race/Ethnicity,Hispanic,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NH,Education Attained,Less than H.S.,14.6,
+NH,Education Attained,H.S. or G.E.D.,12.4,
+NH,Education Attained,Some post-H.S.,10.5,
+NH,Education Attained,College graduate,7.2,
+NJ,Sex,Male,11.5,
+NJ,Sex,Female,10.1,
+NJ,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NJ,Age Group,25-34,1.8,
+NJ,Age Group,35-44,4.8,
+NJ,Age Group,45-54,11.2,
+NJ,Age Group,55-64,17.0,
+NJ,Age Group,65+,21.1,
+NJ,Race/Ethnicity,"White, non-Hispanic",9.8,
+NJ,Race/Ethnicity,"Black, non-Hispanic",16.8,
+NJ,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NJ,Race/Ethnicity,"Asian, non-Hispanic",8.6,
+NJ,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NJ,Race/Ethnicity,"Other, non-Hispanic",14.4,
+NJ,Race/Ethnicity,"Multiracial, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NJ,Race/Ethnicity,Hispanic,10.5,
+NJ,Education Attained,Less than H.S.,13.3,
+NJ,Education Attained,H.S. or G.E.D.,11.9,
+NJ,Education Attained,Some post-H.S.,12.1,
+NJ,Education Attained,College graduate,8.6,
+NM,Sex,Male,12.1,
+NM,Sex,Female,12.4,
+NM,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NM,Age Group,25-34,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NM,Age Group,35-44,5.9,
+NM,Age Group,45-54,15.3,
+NM,Age Group,55-64,23.4,
+NM,Age Group,65+,20.5,
+NM,Race/Ethnicity,"White, non-Hispanic",8.8,
+NM,Race/Ethnicity,"Black, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NM,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",22.2,
+NM,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NM,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NM,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NM,Race/Ethnicity,"Multiracial, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NM,Race/Ethnicity,Hispanic,14.0,
+NM,Education Attained,Less than H.S.,20.1,
+NM,Education Attained,H.S. or G.E.D.,12.1,
+NM,Education Attained,Some post-H.S.,12.0,
+NM,Education Attained,College graduate,8.9,
+NV,Sex,Male,15.3,
+NV,Sex,Female,11.9,
+NV,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NV,Age Group,25-34,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NV,Age Group,35-44,6.5,
+NV,Age Group,45-54,11.5,
+NV,Age Group,55-64,21.7,
+NV,Age Group,65+,27.2,
+NV,Race/Ethnicity,"White, non-Hispanic",12.1,
+NV,Race/Ethnicity,"Black, non-Hispanic",15.3,
+NV,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NV,Race/Ethnicity,"Asian, non-Hispanic",25.9,
+NV,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NV,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NV,Race/Ethnicity,"Multiracial, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NV,Race/Ethnicity,Hispanic,11.3,
+NV,Education Attained,Less than H.S.,12.9,
+NV,Education Attained,H.S. or G.E.D.,12.2,
+NV,Education Attained,Some post-H.S.,15.7,
+NV,Education Attained,College graduate,11.9,
+NY,Sex,Male,13.2,
+NY,Sex,Female,11.5,
+NY,Age Group,18-24,1.7,
+NY,Age Group,25-34,2.2,
+NY,Age Group,35-44,6.4,
+NY,Age Group,45-54,12.6,
+NY,Age Group,55-64,20.0,
+NY,Age Group,65+,23.1,
+NY,Race/Ethnicity,"White, non-Hispanic",10.5,
+NY,Race/Ethnicity,"Black, non-Hispanic",16.4,
+NY,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",24.9,
+NY,Race/Ethnicity,"Asian, non-Hispanic",12.8,
+NY,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+NY,Race/Ethnicity,"Other, non-Hispanic",11.3,
+NY,Race/Ethnicity,"Multiracial, non-Hispanic",11.8,
+NY,Race/Ethnicity,Hispanic,14.3,
+NY,Education Attained,Less than H.S.,19.1,
+NY,Education Attained,H.S. or G.E.D.,13.7,
+NY,Education Attained,Some post-H.S.,13.0,
+NY,Education Attained,College graduate,8.6,
+OH,Sex,Male,13.6,
+OH,Sex,Female,12.7,
+OH,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+OH,Age Group,25-34,2.3,
+OH,Age Group,35-44,7.3,
+OH,Age Group,45-54,14.2,
+OH,Age Group,55-64,20.1,
+OH,Age Group,65+,24.7,
+OH,Race/Ethnicity,"White, non-Hispanic",13.0,
+OH,Race/Ethnicity,"Black, non-Hispanic",18.7,
+OH,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+OH,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+OH,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+OH,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+OH,Race/Ethnicity,"Multiracial, non-Hispanic",11.0,
+OH,Race/Ethnicity,Hispanic,6.8,
+OH,Education Attained,Less than H.S.,16.1,
+OH,Education Attained,H.S. or G.E.D.,14.5,
+OH,Education Attained,Some post-H.S.,14.4,
+OH,Education Attained,College graduate,9.2,
+OK,Sex,Male,13.4,
+OK,Sex,Female,13.1,
+OK,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+OK,Age Group,25-34,2.6,
+OK,Age Group,35-44,6.1,
+OK,Age Group,45-54,17.5,
+OK,Age Group,55-64,21.6,
+OK,Age Group,65+,25.2,
+OK,Race/Ethnicity,"White, non-Hispanic",13.8,
+OK,Race/Ethnicity,"Black, non-Hispanic",17.7,
+OK,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",16.3,
+OK,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+OK,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+OK,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+OK,Race/Ethnicity,"Multiracial, non-Hispanic",9.6,
+OK,Race/Ethnicity,Hispanic,8.7,
+OK,Education Attained,Less than H.S.,18.1,
+OK,Education Attained,H.S. or G.E.D.,13.7,
+OK,Education Attained,Some post-H.S.,12.4,
+OK,Education Attained,College graduate,11.5,
+OR,Sex,Male,12.2,
+OR,Sex,Female,11.9,
+OR,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+OR,Age Group,25-34,3.4,
+OR,Age Group,35-44,8.5,
+OR,Age Group,45-54,12.9,
+OR,Age Group,55-64,17.2,
+OR,Age Group,65+,20.7,
+OR,Race/Ethnicity,"White, non-Hispanic",11.4,
+OR,Race/Ethnicity,"Black, non-Hispanic",21.3,
+OR,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+OR,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+OR,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+OR,Race/Ethnicity,"Other, non-Hispanic",11.8,
+OR,Race/Ethnicity,"Multiracial, non-Hispanic",12.8,
+OR,Race/Ethnicity,Hispanic,12.6,
+OR,Education Attained,Less than H.S.,16.3,
+OR,Education Attained,H.S. or G.E.D.,11.4,
+OR,Education Attained,Some post-H.S.,14.8,
+OR,Education Attained,College graduate,8.6,
+PA,Sex,Male,14.4,
+PA,Sex,Female,12.3,
+PA,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+PA,Age Group,25-34,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+PA,Age Group,35-44,7.5,
+PA,Age Group,45-54,15.0,
+PA,Age Group,55-64,20.5,
+PA,Age Group,65+,22.4,
+PA,Race/Ethnicity,"White, non-Hispanic",12.6,
+PA,Race/Ethnicity,"Black, non-Hispanic",20.3,
+PA,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+PA,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+PA,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+PA,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+PA,Race/Ethnicity,"Multiracial, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+PA,Race/Ethnicity,Hispanic,12.5,
+PA,Education Attained,Less than H.S.,18.1,
+PA,Education Attained,H.S. or G.E.D.,14.1,
+PA,Education Attained,Some post-H.S.,15.6,
+PA,Education Attained,College graduate,9.4,
+RI,Sex,Male,12.7,
+RI,Sex,Female,10.5,
+RI,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+RI,Age Group,25-34,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+RI,Age Group,35-44,6.8,
+RI,Age Group,45-54,10.6,
+RI,Age Group,55-64,18.5,
+RI,Age Group,65+,21.9,
+RI,Race/Ethnicity,"White, non-Hispanic",11.3,
+RI,Race/Ethnicity,"Black, non-Hispanic",12.2,
+RI,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+RI,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+RI,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+RI,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+RI,Race/Ethnicity,"Multiracial, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+RI,Race/Ethnicity,Hispanic,12.0,
+RI,Education Attained,Less than H.S.,15.7,
+RI,Education Attained,H.S. or G.E.D.,13.9,
+RI,Education Attained,Some post-H.S.,11.9,
+RI,Education Attained,College graduate,7.9,
+SC,Sex,Male,14.0,
+SC,Sex,Female,13.8,
+SC,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+SC,Age Group,25-34,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+SC,Age Group,35-44,5.8,
+SC,Age Group,45-54,14.4,
+SC,Age Group,55-64,20.0,
+SC,Age Group,65+,27.6,
+SC,Race/Ethnicity,"White, non-Hispanic",12.0,
+SC,Race/Ethnicity,"Black, non-Hispanic",19.8,
+SC,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+SC,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+SC,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+SC,Race/Ethnicity,"Other, non-Hispanic",33.3,
+SC,Race/Ethnicity,"Multiracial, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+SC,Race/Ethnicity,Hispanic,13.0,
+SC,Education Attained,Less than H.S.,23.5,
+SC,Education Attained,H.S. or G.E.D.,14.0,
+SC,Education Attained,Some post-H.S.,14.7,
+SC,Education Attained,College graduate,9.3,
+SD,Sex,Male,13.0,
+SD,Sex,Female,10.7,
+SD,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+SD,Age Group,25-34,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+SD,Age Group,35-44,3.0,
+SD,Age Group,45-54,12.9,
+SD,Age Group,55-64,18.4,
+SD,Age Group,65+,24.7,
+SD,Race/Ethnicity,"White, non-Hispanic",11.5,
+SD,Race/Ethnicity,"Black, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+SD,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",23.0,
+SD,Race/Ethnicity,"Asian, non-Hispanic",,No responses for this data cell
+SD,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,No responses for this data cell
+SD,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+SD,Race/Ethnicity,"Multiracial, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+SD,Race/Ethnicity,Hispanic,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+SD,Education Attained,Less than H.S.,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+SD,Education Attained,H.S. or G.E.D.,13.7,
+SD,Education Attained,Some post-H.S.,11.2,
+SD,Education Attained,College graduate,9.5,
+TX,Sex,Male,13.6,
+TX,Sex,Female,13.5,
+TX,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+TX,Age Group,25-34,2.2,
+TX,Age Group,35-44,7.4,
+TX,Age Group,45-54,16.8,
+TX,Age Group,55-64,21.9,
+TX,Age Group,65+,29.0,
+TX,Race/Ethnicity,"White, non-Hispanic",11.1,
+TX,Race/Ethnicity,"Black, non-Hispanic",18.2,
+TX,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+TX,Race/Ethnicity,"Asian, non-Hispanic",6.0,
+TX,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+TX,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+TX,Race/Ethnicity,"Multiracial, non-Hispanic",6.4,
+TX,Race/Ethnicity,Hispanic,16.2,
+TX,Education Attained,Less than H.S.,23.2,
+TX,Education Attained,H.S. or G.E.D.,14.4,
+TX,Education Attained,Some post-H.S.,13.1,
+TX,Education Attained,College graduate,8.5,
+UT,Sex,Male,9.5,
+UT,Sex,Female,7.9,
+UT,Age Group,18-24,1.6,
+UT,Age Group,25-34,2.6,
+UT,Age Group,35-44,4.5,
+UT,Age Group,45-54,9.4,
+UT,Age Group,55-64,17.2,
+UT,Age Group,65+,20.4,
+UT,Race/Ethnicity,"White, non-Hispanic",8.6,
+UT,Race/Ethnicity,"Black, non-Hispanic",16.3,
+UT,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",17.3,
+UT,Race/Ethnicity,"Asian, non-Hispanic",7.2,
+UT,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+UT,Race/Ethnicity,"Other, non-Hispanic",,No responses for this data cell
+UT,Race/Ethnicity,"Multiracial, non-Hispanic",6.2,
+UT,Race/Ethnicity,Hispanic,8.6,
+UT,Education Attained,Less than H.S.,11.7,
+UT,Education Attained,H.S. or G.E.D.,8.0,
+UT,Education Attained,Some post-H.S.,9.5,
+UT,Education Attained,College graduate,7.7,
+VA,Sex,Male,12.6,
+VA,Sex,Female,13.2,
+VA,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+VA,Age Group,25-34,3.1,
+VA,Age Group,35-44,3.8,
+VA,Age Group,45-54,11.9,
+VA,Age Group,55-64,22.7,
+VA,Age Group,65+,25.7,
+VA,Race/Ethnicity,"White, non-Hispanic",13.0,
+VA,Race/Ethnicity,"Black, non-Hispanic",18.7,
+VA,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+VA,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+VA,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+VA,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+VA,Race/Ethnicity,"Multiracial, non-Hispanic",12.4,
+VA,Race/Ethnicity,Hispanic,5.4,
+VA,Education Attained,Less than H.S.,18.8,
+VA,Education Attained,H.S. or G.E.D.,14.3,
+VA,Education Attained,Some post-H.S.,13.8,
+VA,Education Attained,College graduate,9.7,
+VT,Sex,Male,10.3,
+VT,Sex,Female,7.7,
+VT,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+VT,Age Group,25-34,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+VT,Age Group,35-44,3.4,
+VT,Age Group,45-54,7.9,
+VT,Age Group,55-64,13.7,
+VT,Age Group,65+,17.0,
+VT,Race/Ethnicity,"White, non-Hispanic",9.0,
+VT,Race/Ethnicity,"Black, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+VT,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+VT,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+VT,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,No responses for this data cell
+VT,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+VT,Race/Ethnicity,"Multiracial, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+VT,Race/Ethnicity,Hispanic,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+VT,Education Attained,Less than H.S.,14.7,
+VT,Education Attained,H.S. or G.E.D.,10.9,
+VT,Education Attained,Some post-H.S.,10.0,
+VT,Education Attained,College graduate,5.9,
+WA,Sex,Male,10.8,
+WA,Sex,Female,9.1,
+WA,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+WA,Age Group,25-34,1.8,
+WA,Age Group,35-44,4.5,
+WA,Age Group,45-54,10.9,
+WA,Age Group,55-64,16.7,
+WA,Age Group,65+,20.2,
+WA,Race/Ethnicity,"White, non-Hispanic",9.6,
+WA,Race/Ethnicity,"Black, non-Hispanic",11.6,
+WA,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",15.3,
+WA,Race/Ethnicity,"Asian, non-Hispanic",9.5,
+WA,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",20.7,
+WA,Race/Ethnicity,"Other, non-Hispanic",9.6,
+WA,Race/Ethnicity,"Multiracial, non-Hispanic",9.4,
+WA,Race/Ethnicity,Hispanic,10.7,
+WA,Education Attained,Less than H.S.,15.3,
+WA,Education Attained,H.S. or G.E.D.,8.5,
+WA,Education Attained,Some post-H.S.,12.1,
+WA,Education Attained,College graduate,7.7,
+WI,Sex,Male,13.2,
+WI,Sex,Female,10.7,
+WI,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+WI,Age Group,25-34,1.9,
+WI,Age Group,35-44,6.3,
+WI,Age Group,45-54,14.7,
+WI,Age Group,55-64,17.3,
+WI,Age Group,65+,21.9,
+WI,Race/Ethnicity,"White, non-Hispanic",11.7,
+WI,Race/Ethnicity,"Black, non-Hispanic",14.1,
+WI,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",31.5,
+WI,Race/Ethnicity,"Asian, non-Hispanic",8.4,
+WI,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+WI,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+WI,Race/Ethnicity,"Multiracial, non-Hispanic",12.5,
+WI,Race/Ethnicity,Hispanic,10.5,
+WI,Education Attained,Less than H.S.,17.2,
+WI,Education Attained,H.S. or G.E.D.,12.2,
+WI,Education Attained,Some post-H.S.,13.1,
+WI,Education Attained,College graduate,9.2,
+WV,Sex,Male,17.7,
+WV,Sex,Female,19.0,
+WV,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+WV,Age Group,25-34,5.1,
+WV,Age Group,35-44,10.4,
+WV,Age Group,45-54,21.1,
+WV,Age Group,55-64,27.9,
+WV,Age Group,65+,29.0,
+WV,Race/Ethnicity,"White, non-Hispanic",18.7,
+WV,Race/Ethnicity,"Black, non-Hispanic",19.7,
+WV,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+WV,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+WV,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,No responses for this data cell
+WV,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+WV,Race/Ethnicity,"Multiracial, non-Hispanic",15.3,
+WV,Race/Ethnicity,Hispanic,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+WV,Education Attained,Less than H.S.,27.9,
+WV,Education Attained,H.S. or G.E.D.,18.7,
+WV,Education Attained,Some post-H.S.,18.5,
+WV,Education Attained,College graduate,12.6,
+WY,Sex,Male,10.5,
+WY,Sex,Female,9.7,
+WY,Age Group,18-24,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+WY,Age Group,25-34,,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+WY,Age Group,35-44,3.8,
+WY,Age Group,45-54,10.5,
+WY,Age Group,55-64,13.4,
+WY,Age Group,65+,20.7,
+WY,Race/Ethnicity,"White, non-Hispanic",10.1,
+WY,Race/Ethnicity,"Black, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+WY,Race/Ethnicity,"American Indian or Alaskan Native, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+WY,Race/Ethnicity,"Asian, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+WY,Race/Ethnicity,"Native Hawaiian or other Pacific Islander, non-Hispanic",,No responses for this data cell
+WY,Race/Ethnicity,"Other, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+WY,Race/Ethnicity,"Multiracial, non-Hispanic",,Prevalence estimate not available if the unweighted sample size for the denominator was < 50 or the Relative Standard Error (RSE) is > 0.3 or if the state did not collect data for that calendar year.
+WY,Race/Ethnicity,Hispanic,9.9,
+WY,Education Attained,Less than H.S.,15.0,
+WY,Education Attained,H.S. or G.E.D.,9.7,
+WY,Education Attained,Some post-H.S.,11.3,
+WY,Education Attained,College graduate,7.6,
