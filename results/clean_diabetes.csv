@@ -1,0 +1,54 @@
+state,state_name,diabetes_prevalence,sample_size,lower_ci,upper_ci
+AK,Alaska,8.9,598,7.9,9.9
+AL,Alabama,13.2,968,12.1,14.2
+AR,Arkansas,13.8,"1,002",12.7,14.9
+AZ,Arizona,10.2,"1,259",9.2,11.3
+CA,California,11.5,"1,116",10.5,12.4
+CO,Colorado,7.8,"1,062",7.2,8.3
+CT,Connecticut,10.1,950,9.2,11.0
+DC,District of Columbia,9.0,353,7.9,10.1
+DE,Delaware,10.8,744,9.6,12.1
+FL,Florida,9.8,"2,130",8.8,10.7
+GA,Georgia,11.6,"1,242",10.7,12.6
+GU,Guam,12.9,322,9.0,16.9
+HI,Hawaii,10.1,851,9.0,11.1
+IA,Iowa,9.9,"1,228",9.2,10.6
+ID,Idaho,8.5,492,7.4,9.5
+IL,Illinois,11.3,"1,664",10.7,12.0
+IN,Indiana,12.7,"2,221",12.1,13.3
+KS,Kansas,11.1,"1,683",10.4,11.8
+KY,Kentucky,14.3,"1,497",13.3,15.4
+LA,Louisiana,13.9,802,12.8,15.0
+MA,Massachusetts,8.5,"1,001",7.8,9.1
+MD,Maryland,10.9,"2,207",10.2,11.6
+ME,Maine,9.1,"1,681",8.5,9.7
+MI,Michigan,11.8,"1,848",11.0,12.6
+MN,Minnesota,8.9,"1,781",8.4,9.4
+MO,Missouri,9.7,"1,040",8.9,10.5
+MS,Mississippi,13.3,462,11.9,14.7
+MT,Montana,7.4,827,6.7,8.1
+NC,North Carolina,11.5,580,10.4,12.5
+ND,North Dakota,9.9,826,9.0,10.7
+NE,Nebraska,9.4,"1,760",8.8,10.0
+NH,New Hampshire,8.3,985,7.4,9.1
+NJ,New Jersey,9.2,"1,037",8.5,10.0
+NM,New Mexico,10.9,524,9.6,12.3
+NV,Nevada,12.1,348,10.1,14.1
+NY,New York,10.8,"5,859",10.3,11.2
+OH,Ohio,11.3,"1,684",10.5,12.1
+OK,Oklahoma,12.0,"1,131",11.3,12.8
+OR,Oregon,10.8,806,9.8,11.7
+PA,Pennsylvania,11.6,502,10.2,13.0
+PR,Puerto Rico,14.4,815,13.0,15.9
+RI,Rhode Island,10.0,736,9.0,11.0
+SC,South Carolina,11.7,"1,839",10.7,12.6
+SD,South Dakota,10.1,896,8.5,11.6
+TX,Texas,13.0,"1,811",11.9,14.0
+UT,Utah,8.8,"1,407",8.3,9.4
+VA,Virginia,11.4,"1,216",10.4,12.4
+VI,Virgin Islands,13.6,231,8.2,19.1
+VT,Vermont,7.2,681,6.6,7.9
+WA,Washington,9.0,"3,105",8.6,9.4
+WI,Wisconsin,10.2,"2,098",9.6,10.9
+WV,West Virginia,15.6,"1,249",14.6,16.7
+WY,Wyoming,8.6,652,7.7,9.5
