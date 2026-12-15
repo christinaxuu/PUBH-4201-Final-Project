@@ -20,7 +20,6 @@ Examples of the questions and requests we gave AI include:
 - How can we merge the datasets using state abbreviations?
 - What is causing the errors in our Python scripts?
 - How can we check for missing values and duplicate records?
-- Where should we include comments to explain our code?
 
 These are paraphrased examples of our requests during the project.
 
