@@ -18,18 +18,19 @@ Are higher rates of household food insecurity associated with higher age-adjuste
 
 Our hypothesis was that states with higher food insecurity rates would also tend to have higher diabetes prevalence.
 
+
 ## Data Sources
 
 We used three publicly available datasets for this project.
 
 ### CDC Behavioral Risk Factor Surveillance System (BRFSS)
 
-- 2024 age-adjusted prevalence of diagnosed diabetes among adults aged 18 and older.
-- 2024 diabetes prevalence estimates by age, sex, race, ethnicity, and educational attainment.
+- 2024 age-adjusted diabetes prevalence among adults aged 18 and older.
+- 2024 diabetes prevalence estimates across demographic groups.
 
-[Age-Adjusted Prevalence Data](https://data.cdc.gov/d2rk-yvas)
+[CDC Age-Adjusted Diabetes Data](https://data.cdc.gov/Behavioral-Risk-Factors/Behavioral-Risk-Factor-Surveillance-System-BRFSS-A/d2rk-yvas)
 
-[Demographic Prevalence Data](https://data.cdc.gov/dttw-5yxu)
+[CDC Demographic Diabetes Data](https://data.cdc.gov/Behavioral-Risk-Factors/Behavioral-Risk-Factor-Surveillance-System-BRFSS-P/dttw-5yxu)
 
 ### USDA Economic Research Service (ERS)
 
@@ -37,7 +38,17 @@ We used three publicly available datasets for this project.
 - Very low food security prevalence by state.
 - Estimates averaged across 2022–2024.
 
-[USDA Food Security Data](https://www.ers.usda.gov/topics/food-nutrition-assistance/food-security-in-the-us/key-statistics-graphics#foodsecure)
+[USDA Food Security Data](https://www.ers.usda.gov/topics/food-nutrition-assistance/food-security-in-the-us/key-statistics-graphics)
+
+[USDA Household Food Security in the United States in 2024](https://ers.usda.gov/publications/113622)
+
+### Project Datasets
+
+The CSV files used in our analysis are available in the repository:
+
+- [Age-Adjusted Diabetes CSV](data/diabetes_age_adjusted.csv)
+- [Demographic Diabetes CSV](data/diabetes_demographics.csv)
+- [Food Insecurity CSV](data/food_insecurity.csv)
 
 ## Repository Organization
 
