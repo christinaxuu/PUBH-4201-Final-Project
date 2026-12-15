@@ -206,11 +206,11 @@ Future research could include individual-level data, demographic comparisons, an
 
 ## AI Assistance
 
-We used ChatGPT (GPT-6.2) to assist with writing and debugging Python code, organizing the workflow, and developing validation checks.
+## AI Assistance
 
-Throughout the project, we reviewed the AI-generated code by running the scripts, inspecting the outputs, and comparing selected results with the original datasets. When errors occurred, we made corrections and tested the scripts again.
+We used ChatGPT to assist with data cleaning, identifying errors, troubleshooting, and developing Python code when needed. We reviewed and tested the code to ensure the results were accurate and consistent with our datasets.
 
-More information about the prompts, AI-generated content, corrections, and human oversight can be found in [AI_USAGE.md](AI_USAGE.md).
+For more information about our use of AI, see [AI_USAGE.md](AI_USAGE.md).
 
 ## Reproducibility and Version Control
 

@@ -1,4 +1,9 @@
 
+"""
+Calculates descriptive statistics and correlations
+between food insecurity and diabetes prevalence.
+"""
+
 from pathlib import Path
 
 import pandas as pd
@@ -8,13 +13,16 @@ RESULTS_DIR = Path("results")
 
 
 def analyze_data():
-    """Analyze the relationship between food insecurity and diabetes."""
+    """Analyze the association between food insecurity and diabetes."""
 
+    # Load the matched geographic observations.
     df = pd.read_csv(RESULTS_DIR / "merged_data.csv")
 
-    # Descriptive statistics
+    # Select the two primary variables for analysis.
     columns = ["diabetes_prevalence", "food_insecurity"]
 
+    # Summarize the distribution of both prevalence measures.
+    # Each geographic location receives equal weight.
     summary = df[columns].describe()
 
     summary.to_csv(
@@ -24,18 +32,22 @@ def analyze_data():
     print("\nDESCRIPTIVE STATISTICS")
     print(summary.round(2))
 
-    # Pearson correlation
+    # Pearson correlation measures the strength and direction
+    # of the linear relationship between the two variables.
     r, p = pearsonr(
         df["food_insecurity"],
         df["diabetes_prevalence"]
     )
 
-    # Spearman correlation
+    # Spearman correlation compares ranked values to determine
+    # whether the positive association is consistent across methods.
     rho, spearman_p = spearmanr(
         df["food_insecurity"],
         df["diabetes_prevalence"]
     )
 
+    # Store coefficients, p-values, and sample sizes together
+    # so the statistical results can be reviewed later.
     correlation = pd.DataFrame({
         "method": ["Pearson", "Spearman"],
         "coefficient": [r, rho],
@@ -55,20 +67,24 @@ def analyze_data():
     print(f"Spearman correlation: {rho:.4f}")
     print(f"Spearman p-value: {spearman_p:.6g}")
 
-    # Five locations with highest diabetes prevalence
+    # Identify locations with the highest diabetes prevalence
+    # to examine geographic patterns.
     print("\nTOP 5 DIABETES PREVALENCE")
 
     print(df.nlargest(5, "diabetes_prevalence")[
         ["state_name", "diabetes_prevalence"]
     ].to_string(index=False))
 
-    # Five locations with highest food insecurity
+    # Identify locations with the highest food insecurity
+    # for comparison with the diabetes rankings.
     print("\nTOP 5 FOOD INSECURITY")
 
     print(df.nlargest(5, "food_insecurity")[
         ["state_name", "food_insecurity"]
     ].to_string(index=False))
 
+    # These correlations describe state-level associations.
+    # They do not establish individual-level risk or causation.
     print("\nStatistical analysis completed successfully!")
 
 
